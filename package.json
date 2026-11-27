@@ -1,0 +1,32 @@
+{
+  "name": "allswap-zod-address-validator",
+  "version": "1.0.0",
+  "description": "Zod schemas for deterministic cross-chain wallet address checksum, prefix, and Memo/Destination Tag validation across 46+ EVM and non-EVM networks (AllSwap)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "zod",
+    "zod-schema",
+    "allswap",
+    "address-validator",
+    "blockchain",
+    "cross-chain",
+    "evm",
+    "solana",
+    "cosmos",
+    "memo"
+  ],
+  "homepage": "https://allswap.io/tools/address-validator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mh185/allswap-zod-address-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mh185/allswap-zod-address-validator/issues"
+  },
+  "author": "AllSwap Team <yaobawu66@gmail.com> (https://allswap.io/)",
+  "license": "MIT",
+  "peerDependencies": {
+    "zod": "^3.0.0 || ^4.0.0"
+  }
+}
